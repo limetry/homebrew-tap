@@ -14,11 +14,18 @@ Upgrade:
 brew update && brew upgrade limetry
 ```
 
+On newer Homebrew builds that enforce [tap trust](https://docs.brew.sh/Tap-Trust):
+
+```bash
+brew trust limetry/tap
+brew install limetry/tap/limetry
+```
+
 ## Formula source
 
 `Formula/limetry.rb` installs the published npm package `@limetry/cli` (immutable
-registry tarball + SHA-256). Releases of `limetry/limetry` bump this formula via
-GitHub Actions when `HOMEBREW_TAP_TOKEN` is configured.
+registry tarball + SHA-256). Stable `v*` tags on `limetry/limetry` bump this
+formula via GitHub Actions when `HOMEBREW_TAP_TOKEN` is configured.
 
 ## Official Homebrew (`brew install limetry`)
 
